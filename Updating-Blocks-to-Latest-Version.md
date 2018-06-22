@@ -1,0 +1,1 @@
+* `git submodule update --remote --merge` will update the block submodules to the latest versions of the blocks.
